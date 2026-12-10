@@ -1,0 +1,7 @@
+allowed-users:
+  - Uij100
+
+look-at-player: laithalqawasmeh
+
+# true = use the custom designs from the resource pack (black elytra, blue sword, evoker staff)
+use-custom-models: true
