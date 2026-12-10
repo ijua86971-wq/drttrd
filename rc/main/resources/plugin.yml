@@ -1,0 +1,15 @@
+name: VillEvent
+version: 1.0.0
+main: com.uij100.villevent.VillEventPlugin
+api-version: '26.3'
+description: Village raid event with a proposal, waves and a Vindicator boss.
+commands:
+  villevent:
+    description: Start (or stop) the village event
+    usage: /villevent [stop]
+  givethevill:
+    description: Give the requested items to the villager
+    usage: /givethevill
+  herorewards:
+    description: Give the hero rewards (Uij100 only)
+    usage: /herorewards [player]
